@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900&display=swap');
+
+* {
+    font-family: 'Cairo', sans-serif !important;
+}
+
+body {
+    direction: rtl;
+    text-align: right;
+}
+
+/* تحسين الخط العربي */
+.fi-sidebar-nav-item-label,
+.fi-header-heading,
+.fi-section-header-heading,
+.fi-ta-text,
+.fi-btn-label {
+    font-family: 'Cairo', sans-serif !important;
+}
